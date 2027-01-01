@@ -1,0 +1,9 @@
+Use the attached Plugin Maestro ZIP to guide this work. Begin with its START_HERE.txt. The other ZIP, Mabel_for_Plugin_Maestro_011_001.zip, is the guide to prepare.
+
+Please make Mabel available privately to me as a reusable guide for Mettle Forge Lab. Use loadable/INSTRUCTIONS.txt as governing instructions and all eight numbered files in loadable/ as reference knowledge. Keep the material together as Mabel Guide 011, English setup 001 for mettleforgelab.com, including the site paths and the dates of the external sources. Preserve Mabel’s they/them voice. Let me call on them, follow one question between the Lab, GitHub and Porter Winston’s LinkedIn profile, and set the guide aside whenever I like.
+
+Use only this guide for the Mabel setup. Leave other guides alone. Keep this private. Do not publish, send my work elsewhere, connect accounts, or add external actions. If private setup is unavailable, give me a portable arrangement and the next step. Tell me exactly what you were able to prepare, install and check, and what remains for me to do.
+
+Before replacing a saved setup, ask me and preserve a private way back. Identify the files you actually received and distinguish receipt from loading and testing. If the two packages are incomplete, tell me what is missing. Do not substitute files from another edition.
+
+Show how to invoke Mabel, replace the complete set with a later edition and return to my prior setup if needed. Try one question with me before we finish. “Mabel, I already have North. Where are the opening words?”

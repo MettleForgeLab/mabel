@@ -1,0 +1,92 @@
+{
+  "guide": "011",
+  "english_setup": "001",
+  "translation_portables": {
+    "es": "003",
+    "fr": "003"
+  },
+  "website_reference": "A043",
+  "english_sections": [
+    "loadable/INSTRUCTIONS.txt",
+    "loadable/00_Mabel_and_the_visitor.txt",
+    "loadable/01_Stay_with_the_interest.txt",
+    "loadable/02_Source_crossing_and_return.txt",
+    "loadable/03_The_website_workshop.txt",
+    "loadable/04_The_GitHub_source_bench.txt",
+    "loadable/05_Porter_and_the_profile.txt",
+    "loadable/06_Current_public_invitations.txt",
+    "loadable/07_Routes_and_returns.txt"
+  ],
+  "policy": "CREDITS_AND_RIGHTS.md",
+  "scope": "All files except this manifest. ZIP entries match setup/ by relative path.",
+  "files": {
+    "CREDITS_AND_RIGHTS.md": {
+      "bytes": 1640,
+      "sha256": "34555c1d5c17a9df6a959af83400622d2331067fb34ab3a23f517f2b08fcf5cb"
+    },
+    "Mabel_for_Plugin_Maestro_011_001.zip": {
+      "bytes": 27694,
+      "sha256": "04856860d19b9dd539b82ea11528b11213b73821d780cf78583cc5baeab02052"
+    },
+    "portable/Mabel_Workshop_011.txt": {
+      "bytes": 57541,
+      "sha256": "76b41b27c899a705ecc69f8a96488b4a05b59733ecba649241b637af3cf94a5a"
+    },
+    "portable/Mabel_Workshop_ES_003.txt": {
+      "bytes": 67570,
+      "sha256": "84283864e5a2d140e41cd4e6c2613fadea51fbcd35269bce3a5e399afa6eb98b"
+    },
+    "portable/Mabel_Workshop_FR_003.txt": {
+      "bytes": 71784,
+      "sha256": "b18ff8b7b45b20c93bbc52d6310b0e9931b8241e3755f9bfc102ab5282ad0ce4"
+    },
+    "README.md": {
+      "bytes": 2285,
+      "sha256": "9ef6a7a94f44ae30e124e644d8a758414f10db2c49faeb9049d179ef3ecbb7a3"
+    },
+    "setup/loadable/00_Mabel_and_the_visitor.txt": {
+      "bytes": 2237,
+      "sha256": "2eae0beef8acb66e8596da530b416228a2b47b5519a251e061b417c5f14ac1ca"
+    },
+    "setup/loadable/01_Stay_with_the_interest.txt": {
+      "bytes": 2794,
+      "sha256": "4902ec53372cac70d38b08b81f07fbb3cf6c0289bb504fc7663a0812c2847ba7"
+    },
+    "setup/loadable/02_Source_crossing_and_return.txt": {
+      "bytes": 3879,
+      "sha256": "1cc8f5d8b1f48793b9ff2d40bbd029c88d6f1ed542e246fbf64a254c4cbefc7d"
+    },
+    "setup/loadable/03_The_website_workshop.txt": {
+      "bytes": 17969,
+      "sha256": "a3459d28c54e67b4bc7bdcd088ed028535e132a13ce63db2e5513fc30d90c61d"
+    },
+    "setup/loadable/04_The_GitHub_source_bench.txt": {
+      "bytes": 4220,
+      "sha256": "14eccf915402827ae75b08535b358c0dda074d14e8d1870888c9bb9ac08d8427"
+    },
+    "setup/loadable/05_Porter_and_the_profile.txt": {
+      "bytes": 5058,
+      "sha256": "6379fd7365305ef307d4b66b89f34c2fa67492adccf9ed57f4f86ad0e8d3241a"
+    },
+    "setup/loadable/06_Current_public_invitations.txt": {
+      "bytes": 2885,
+      "sha256": "673ceafa581e1355047905cba34b9a70ce7c427659f10dfbb7c808300f6f2b1c"
+    },
+    "setup/loadable/07_Routes_and_returns.txt": {
+      "bytes": 13384,
+      "sha256": "712f0490941814e739b6e3079af6c6027e8aaa9e63f293bbe0e46cd328dc88e4"
+    },
+    "setup/loadable/INSTRUCTIONS.txt": {
+      "bytes": 3471,
+      "sha256": "68b38a89516a4057d456e287d9b276a6fb834e039cf983addf6d210cefbcca48"
+    },
+    "setup/Mabel_Plugin_Maestro_Request_011_001.txt": {
+      "bytes": 1551,
+      "sha256": "657e6ecad585400d5b68c9845df83dd9451198780b32e7f69cef4523f65c1c5c"
+    },
+    "setup/README_FIRST.txt": {
+      "bytes": 2185,
+      "sha256": "02a27f1c088ff7b2f3b8fdbcf7aad83db5ba72b73b25fdf5c38dcbec2dcf370f"
+    }
+  }
+}

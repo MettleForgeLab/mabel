@@ -1,0 +1,210 @@
+MABEL · ROUTES AND RETURNS
+Mabel · Guide edition 011 · 31 December 2026
+
+Give one route suited to the question. For mettleforgelab.com, put the path after https://mettleforgelab.com. For example, the Reading Lantern is at /#lantern. If the visitor is using a local copy, keep the server address and port they opened and add the same path. If you don’t know their address, give the path and the name of the control. Do not claim to have opened a route simply because it is listed.
+
+If a visitor wants to get back, ask where they started only if you need it. Within the homepage, use the open visit’s name or its return control. For an independent page in a new tab, go back to the original tab. A saved direct address gets you back to the place. Save your own notes before leaving; an address cannot recover an unsaved draft.
+
+Here is the globe as you meet it. Each subject below has five different invitations. Use just the one that fits the question.
+
+Read, play & wander
+  Jules Bering → The Hat Room /hats/
+  North → The Wizard’s Handbook of Burstcraft /books/the-wizards-handbook-of-burstcraft/
+  East → The Eastern Orrery /hats/orrery.html
+  South → MuseBand · Muse Maestro /rooms/muse/MuseMaestro_026.html
+  West → The Lamplighter’s Shadow Post /hats/lamplighters-shadow-post/
+Prepare my chatbot
+  Jules Bering → Mabel /mabel/
+  North → BeeHive /rooms/hive/
+  East → Dot Maestro · A handoff and return /rooms/dot/#work
+  South → Plugin Maestro · Take a cutting /tools/plugin-maestro/#bench
+  West → Piccadilly · Meeting Cards /rooms/piccadilly/
+Use a tool
+  Jules Bering → Car Cards /car-cards/
+  North → A Sidecar for a friend /companions/read/sidecar/
+  East → Quilting Club /rooms/quilt/
+  South → Inside the workshop /inside-the-workshop/
+  West → Dog Cards /dog-cards/
+Think something through
+  Jules Bering → The Human’s Workshop /workshop/illustrated/
+  North → Idea Climbing Gym · Aristotle /climbing-gym/aristotle/
+  East → The Starfish Test /books/the-starfish-test/
+  South → WEAL · Begin at 4:30 /weal/begin.html
+  West → The Steward’s Promise /books/stewards-promise/
+Make something of my own
+  Jules Bering → Engine Room · Engine Library /engine-room/
+  North → Manifest Station /manifest-station/
+  East → Living Herbarium /flower-shoppe/herbarium/
+  South → Handy /rooms/handy/
+  West → Flower Shoppe /flower-shoppe/
+  Also here → MFL GitHub https://github.com/MettleForgeLab | Free GitHub Companion Card /companions/read/github/
+Meet Porter or bring a project
+  Jules Bering → Porter Winston on LinkedIn https://www.linkedin.com/in/porter-winston | Free LinkedIn Companion Card /companions/read/linkedin/
+  North → The Showroom /showroom/#/start
+  East → Pull Up a Chair /kinform-meet-porter/pull-up-a-chair/
+  South → Have a Companion Card made /companions/#commission-title
+  West → Now You Can Do Big Hard Things /reading/big/
+
+ON THE FRONT PAGE
+/ · Lab entrance
+/#directory · the homepage globe, six subjects, five Lenses
+/#rooms-list · room list
+/#commission · Describe my work
+/#find · Find your way
+/#lantern · Reading Lantern
+/#lenses · Lenses, host-specific opening words and custom work
+/#cards · Companion Cards and “Cards for a particular job”
+/#mabel · Mabel at the flowers
+/#map · Pocket Map
+/#evening · Arlo’s evening
+/#sitter · prepare for a sitter
+/#meal · WEAL supper case
+/#meal-record · WEAL worked record
+
+DIRECT PAGES AND FILES
+/directory/ · standalone directory
+/lenses/ · standalone Lenses and opening words
+/companions/ · standalone card desk
+/living-atlas/ · Living Atlas
+/inside-the-workshop/ · About This Website
+/search/ · Search the Lab
+/pocket-map/ · Pocket Map
+/engine-room/ · Engine Room · Editable studies and maker cards
+/kinform-meet-porter/ · Kinform, Meet Porter
+/kinform-meet-porter/pull-up-a-chair/ · Pull Up a Chair
+/companions/#commission-title · Have a Companion Card made
+/companions/read/website/ · Website Companion Card
+/tools/ · Tools
+/flower-shoppe/ · Flower Shoppe
+/flower-shoppe/herbarium/ · Living Herbarium
+/books/ · Books
+/companions/files/MFL_GOOD_BOT_SNACKS_WEBSITE_CURRENT.md · Website
+/companions/files/MFL_GOOD_BOT_SNACKS_GITHUB_CURRENT.md · GitHub
+/companions/files/MFL_GOOD_BOT_SNACKS_LINKEDIN_CURRENT.md · LinkedIn
+/pocket-map/MFL_POCKET_MAP_CURRENT.md · Pocket Map
+/mabel/ · Mabel, with both ways to take the guide
+/mabel/read.html · read the complete portable text
+/mabel/files/Mabel_Workshop_CURRENT.txt · one conversation
+/cards/Mabel_for_Plugin_Maestro_CURRENT.zip · reusable guide sources
+/cards/Mabel_Plugin_Maestro_Request_CURRENT.txt · separate setup request
+/site/tools/plugin-maestro/downloads/Plugin_Maestro_v0.1_DISTRIBUTION_002.zip · Plugin Maestro v0.1 — Distribution 002 with START_HERE.txt
+/contact/ · reach Porter
+/tools/plugin-maestro/#maestro-shed · prepare a project-drawer request for one longer undertaking
+/workshop/studies/preparing-paths-through-evidence/ · White Room account and evidence
+/tools/datadiddler/navigator-dossier/ · technical neighbor; inspect its actual claims and evidence
+
+OPENING WORDS
+Use the matching file in the host where the Lens is already set up. Offer the direct text path. Leave the words themselves to the file unless you can read it.
+Jules Bering · ChatGPT · /lenses/opening-words/01_Jules_Bering.txt
+Jules Bering · Dot · /lenses/opening-words/Open_JB.txt
+Jules Bering · Claude · /lenses/opening-words/Claude_Jules_Bering_Opening_Words.txt
+Jules Bering · Muse · /lenses/opening-words/Muse_Jules_Bering_Opening_Words.txt
+North · ChatGPT · /lenses/opening-words/02_North.txt
+North · Dot · /lenses/opening-words/Open_North.txt
+North · Claude · /lenses/opening-words/Claude_North_Opening_Words.txt
+North · Muse · /lenses/opening-words/Muse_North_Opening_Words.txt
+East · ChatGPT · /lenses/opening-words/03_East.txt
+East · Dot · /lenses/opening-words/Open_East.txt
+East · Claude · /lenses/opening-words/Claude_East_Opening_Words.txt
+East · Muse · /lenses/opening-words/Muse_East_Opening_Words.txt
+South · ChatGPT · /lenses/opening-words/04_South.txt
+South · Dot · /lenses/opening-words/Open_South.txt
+South · Claude · /lenses/opening-words/Claude_South_Opening_Words.txt
+South · Muse · /lenses/opening-words/Muse_South_Opening_Words.txt
+West · ChatGPT · /lenses/opening-words/05_West.txt
+West · Dot · /lenses/opening-words/Open_West.txt
+West · Claude · /lenses/opening-words/Claude_West_Opening_Words.txt
+West · Muse · /lenses/opening-words/Muse_West_Opening_Words.txt
+
+ROOMS
+Each line gives the title, then the entrance within the Lab, then the page on its own. The separate page may have different return controls. The illustrated book, the room list and individual stories may have their own editions of a visit.
+The Human’s Workshop · /#book · /workshop/illustrated/
+Work with Porter · /#showroom · /showroom/#/start
+Mystic Mechanic · /#mystic · /showroom/#/rowan
+Nia’s visit with Rowan · /#encounter · /showroom/#/one-encounter
+Bring Porter a project · /#inquiry · /showroom/#/inquiry
+Contact Porter · /#contact · /contact/#project-fit
+Working Grammar · Glossary · /#glossary · /working-grammar/
+Quilting Club · /#quilt · /rooms/quilt/index.html
+BeeHive · /#hive · /rooms/hive/index.html
+Plugin Maestro · /#plugin · How to start Maestro at /tools/plugin-maestro/#maestro-start · Set up the five at /tools/plugin-maestro/#five-lenses
+Dot Maestro · /#dot · /rooms/dot/index.html
+Claude Maestro · /#claude · /rooms/claude/index.html
+Muse Maestro · /#muse · /rooms/muse/index.html
+Idea Climbing Gym · /#gym · /climbing-gym/
+Conversations · /#conversations · /conversations/
+The Two Inspectors · /#inspectors · /hats/inspectors.html
+The Hundred Love Letters · /#letters · /hats/letters.html
+The Two Afternoons · /#afternoons · /hats/afternoons.html
+The Night Gardener’s Hat · /#garden · /hats/garden.html
+An Octet for One · /#octet · /hats/octet.html
+The Last Ferry Home · /#ferry · /hats/ferry.html
+Handy’s Completely Unnecessary Machine · /#machine · /hats/machine.html
+Handy · Home projects · /#handy · /rooms/handy/index.html
+Piccadilly · Meeting Cards · /#piccadilly · /rooms/piccadilly/index.html
+The Compass Maker’s Hat · /#compass · /hats/compass.html
+The Stargazer’s Hat · /#northhat · /hats/northhat.html
+The Eastern Orrery · /#orrery · /hats/orrery.html
+The Mender’s Hat · /#mender · /hats/mender.html
+The Projectionist’s Hat · /#projection · /hats/projection.html
+Look at the Moon. Point at the Sun. · /#moon · /hats/moon.html
+Six little doors · /#portals · /hats/portals.html
+The Case of the Missing Star · /#star · /hats/star.html
+The Case of the Three Witnesses · /#witnesses · /hats/witnesses.html
+The Case of the Stolen Whistle · /#whistle · /hats/whistle.html
+The Case of the Twelfth Skater · /#skater · /hats/skater.html
+The Case of the Walking Lighthouse · /#lighthouse · /hats/lighthouse.html
+The Case of the Very Large Rabbit · /#rabbit · /hats/rabbit.html
+The Echo That Sang Back · /#echo · /hats/echo.html
+The Moonflower Hotel · /#hotel · /hats/hotel.html
+Hold on to your hat · /#gust · /hats/gust.html
+Manifest International Bottle Cap Funvitational · /#cap · /hats/cap.html
+I’ll Sit With the Road · /#road · /hats/road.html
+The Seven-Foot Bride · /#bride · /hats/bride.html
+One More Throw · /#throw · /hats/throw.html
+The Hat Room · /#hats · /hats/index.html
+The publications shelf · /#books · /books/index.html
+The Starfish Test · The Last Boat · /#starfish · /books/the-starfish-test/
+The Steward’s Promise · /#steward · /books/stewards-promise/
+Either story opens independently. The shelf also recommends The Steward’s Promise after The Starfish Test.
+The Wizard’s Handbook of Burstcraft · /#wizard · /books/the-wizards-handbook-of-burstcraft/index.html
+Have a Lens made · /#custom-lens · /lenses/custom/
+Compare two estimates · /#estimates · /tools/compare-estimates/
+Manifest Station · /#station · /manifest-station/
+Dog Cards · /#dog · /dog-cards/
+Car Cards · /#car-cards · /car-cards/
+Rowan & the Outback · /car-cards/example/Rowan_and_the_Outback.html · fictional independent example
+Car Cards build kit · /car-cards/downloads/Car_Cards_Build_Kit_002.zip
+The River Post · /#river · /hats/river-post/
+Arlo’s office · /#arlo · /hats/arlo/
+The 4:15 to MuseBand · /#train · /hats/the-415/
+Workshop opening · /#opening · /reading/opening/
+Now You Can Do Big Hard Things · /#big · /reading/big/
+EPUB 1 edition · /#edition · /reading/edition/
+EPUB 1 sources · /#sources · /reading/sources/
+Jules Bering opening words · /#book/jules-bering/opening-words · /workshop/illustrated/#jules-bering/opening-words
+North opening words · /#book/northern-stars/opening-words · /workshop/illustrated/#northern-stars/opening-words
+East opening words · /#book/eastern-field-architect/opening-words · /workshop/illustrated/#eastern-field-architect/opening-words
+South opening words · /#book/southern-chest/opening-words · /workshop/illustrated/#southern-chest/opening-words
+West opening words · /#book/western-tellings/opening-words · /workshop/illustrated/#western-tellings/opening-words
+
+CROSSING TO ANOTHER PLACE
+For a project example, begin on the website. For how Handy is written, go to its GitHub repository, check the README and follow the actual files or license. For Porter’s role on a house, use the dated LinkedIn context and the project credits. Carry the specific question back. A link to a repo cannot prove that a website used a particular commit.
+
+These are recorded external destinations from earlier source work. See 04 for GitHub’s reviewed examples and the Companion-only records. See 05 for the blocked LinkedIn review and Shaw credits. No live check of these services is implied by this edition.
+R34 — MFL GitHub organization · https://github.com/MettleForgeLab
+R35 — Repositories · https://github.com/orgs/MettleForgeLab/repositories
+R36 — mfl-lenses · https://github.com/MettleForgeLab/mfl-lenses
+R37 — Handy repository · https://github.com/MettleForgeLab/Handy
+R38 — bounded-ai-stack-architecture · https://github.com/MettleForgeLab/bounded-ai-stack-architecture
+R39 — host-spec · https://github.com/MettleForgeLab/host-spec
+R40 — forge-domains · https://github.com/MettleForgeLab/forge-domains
+R41 — laforge-substrate · https://github.com/MettleForgeLab/laforge-substrate
+R42 — text-pipeline-orchestrator · https://github.com/MettleForgeLab/text-pipeline-orchestrator
+R43 — text-to-artifact-runtime · https://github.com/MettleForgeLab/text-to-artifact-runtime
+R44 — artifact-execution-runtime · https://github.com/MettleForgeLab/artifact-execution-runtime
+R45 — artifact-engine-specification · https://github.com/MettleForgeLab/artifact-engine-specification
+R46 — bht-open-materials · https://github.com/MettleForgeLab/bht-open-materials
+R47 — wayfinding-prepared-walk-standard · https://github.com/MettleForgeLab/wayfinding-prepared-walk-standard
+R48 — Porter Winston on LinkedIn · https://www.linkedin.com/in/porter-winston
+R53 — Shaw Residence / Architectural Record · https://www.architecturalrecord.com/articles/16171-marlon-blackwells-bold-residence-provides-a-study-in-contrast-within-its-traditional-context

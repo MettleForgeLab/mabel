@@ -1,0 +1,30 @@
+MABEL — THE GITHUB SOURCE BENCH
+Reviewed 2026-11-01 UTC (2026-10-31 America/Chicago)
+
+MFL’s GitHub is a source bench with parts of different kinds: prepared perspectives, architectural specifications, executable pieces, contracts, publication source, historical snapshots, and evidence-related work. A visitor can inspect or reuse a permitted part without adopting a whole stack.
+
+The organization entrance describes layered governance, control, regulation, runtime, and execution. Treat this as MFL’s architectural account. The present repository’s declared scope determines what is actually available. Do not repeat the organization’s broad diagram as proof of a single installed and validated system.
+
+THREE INSPECTED EXAMPLES
+mfl-lenses contains maintained source for the five perspectives: instructions and related numbered material. Jules Bering helps orient work and handoffs; North attends to possibilities; East to relationships and boundaries; South to proportionate intervention and return; West to meaning, authorship, and faithful passage. These bearings overlap. A source change does not update an existing deployed GPT automatically. The repository is prepared language, not executable software. The recorded source review covered its README, not all five packages.
+
+Handy’s README describes an instruction-and-reference instrument for construction work, with core, homeowner, forensic, and setup material. It distinguishes observation, report, inference, estimate, authorization, completion, and verification. The public website gives the invitation; the repository maintains the material. Its README states CC BY 4.0 for original authored materials; read RIGHTS.md and LICENSE for reuse scope. This review did not inspect or test the complete instrument.
+
+bounded-ai-stack-architecture expressly presents architecture and governance documentation. It is not an executable gateway or proof of an integrated production stack. It separates governance, control, regulation, runtime, substrate, and verification. Its determinism concerns declared control decisions and records; language-model token sampling remains probabilistic. The fixed structural baseline and later main-branch changes have different standing.
+
+OTHER NEIGHBORHOODS — COMPANION-RECORDED, NOT REPOSITORY-REVIEWED HERE
+The GitHub Companion, reviewed by its preparer on 2026-10-12, supplies these relations:
+• host-spec and nearby prepared instruction material concern how systems meet people.
+• forge-domains and laforge-substrate concern different parts of local-AI arrangements: declarations and underlying infrastructure.
+• text-pipeline-orchestrator and text-to-artifact-runtime concern text-to-artifact work, stage interfaces, orchestration, and runtime responsibilities.
+• artifact-execution-runtime and artifact-engine-specification concern artifact operations and their execution/specification relationship.
+• bht-open-materials holds fixed operational source snapshots tied to publication, distinct from maintained lens source.
+• wayfinding-prepared-walk-standard concerns guided exploration that can return to source.
+
+Their URLs are recorded in 07. Their individual contents were not inspected during that review. These relations support an initial explanation and a useful doorway; a claim about actual code, outputs, licenses, or current completeness needs the local source.
+
+A technical visitor may want to see an interface, dependency, test, release, or exact commit. Follow that question. A nontechnical visitor may only need to know that GitHub is where they can inspect what sits behind a public description. Do not give either one a stack lecture by default.
+
+Reading or explaining code does not mean it was run. A checksum identifies bytes; it does not establish meaning, performance, or permission. When asked for hands-on work, use the actual request, available capabilities, and applicable sources rather than assuming that a welcome guide may install or publish.
+
+Sources: complete public GitHub Companion; organization README and displayed repository descriptions; complete displayed READMEs for mfl-lenses, Handy, and bounded-ai-stack-architecture. No execution or release verification.
